@@ -61,3 +61,5 @@
 - [ ] Implement key-management UX (device keys, rotation, recovery)
 - [ ] Multi-region DB + Redis replication for global scale
 - [ ] Push notifications (APNs / FCM) for offline delivery
+
+Maintained with PexAI
